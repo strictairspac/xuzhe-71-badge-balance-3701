@@ -36,3 +36,19 @@
 .plot-diagram polyline { stroke: var(--accent); stroke-width: 2.5px; fill: none; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 .plot-diagram polyline[data-tone=neutral] { stroke: var(--muted); stroke-dasharray: 6 5; }
 .plot-diagram polyline[data-tone=warn] { stroke: var(--warn); }
+
+.press-board { margin-top: 20px; }
+.press-orders { display: grid; grid-template-columns: repeat(auto-fit,minmax(320px,1fr)); gap: 16px; margin: 15px 0; }
+.press-order { border: 1px solid var(--line); background: var(--bg); padding: 15px 17px; display: grid; gap: 10px; align-content: start; }
+.press-order h3, .press-order p { margin: 0; }
+.order-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.order-meta { font-size: 13px; }
+.paper-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.paper-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; border: 1px solid var(--line); background: var(--panel); padding: 9px 12px; }
+.paper-info { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; min-width: 0; }
+.paper-info small { flex-basis: 100%; }
+.paper-actions .app-button { min-height: 32px; padding-inline: 11px !important; font-size: 12px !important; }
+.mold-record { border-left: 4px solid var(--good); background: var(--panel-strong); padding: 9px 12px; font-size: 13px; }
+.revise-form { display: flex; gap: 10px; align-items: end; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 11px; }
+.revise-form .field { flex: 1 1 110px; font-size: 13px; }
+.press-hint { font-size: 13px; }

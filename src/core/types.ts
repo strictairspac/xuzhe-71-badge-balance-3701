@@ -16,4 +16,13 @@ export type Parameters = Record<string, InputValue>
 export type Role = 'operator' | 'reviewer' | 'reader'
 export type Snapshot = { id: string; at: string; scenario: string; parameters: Parameters; inputs: string[]; result: Result }
 export type Handoff = { runId: string; at: string; note: string }
-export type State = { items: Item[]; runs: Snapshot[]; handoffs: Handoff[]; role: Role }
+export type Pin = { x: number; y: number }
+export type PaperStatus = 'printing' | 'ready' | 'verified' | 'used' | 'void'
+export type Paper = { id: string; orderId: string; revision: number; status: PaperStatus; printedAt: string; note: string }
+export type MoldRecord = { paperId: string; at: string; pin: Pin; revision: number }
+export type MoldOrder = {
+  id: string; title: string; arrivedAt: string; handoffAt: string; countAt?: string
+  pin: Pin; revision: number; moldable: boolean; note: string; mold?: MoldRecord
+}
+export type Press = { orders: MoldOrder[]; papers: Paper[]; blanks: number }
+export type State = { items: Item[]; runs: Snapshot[]; handoffs: Handoff[]; role: Role; press: Press }
